@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e6e6e6;
+    font-family: Arial;
+}
+
+/* CONTENEDOR */
+#contenedor {
+    width: 95%;
+    margin: 20px auto;
+    border: 1px solid #999;
+    background: #f2f2f2;
+}
+
+/* CABECERA */
+#cabecera {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    border-bottom: 1px solid #999;
+}
+
+/* TITULO */
+#titulo h1 {
+    font-size: 22px;
+}
+
+#titulo h2 {
+    font-size: 14px;
+}
+
+/* MENU */
+#menu {
+    display: flex;
+    gap: 50px;
+}
+
+.bloque p {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+/* BOTONES */
+.botones {
+    display: flex;
+    gap: 10px;
+}
+
+.botones a {
+    text-decoration: none;
+    border: none;
+    padding: 4px 8px;
+    font-size: 12px;
+    color: black;
+    background: none;
+    border-radius: 4px;
+}
+
+/* CONTENIDO */
+#contenido {
+    padding: 20px;
+}
+
+/* CAJA PRINCIPAL */
+#caja {
+    border: 1px solid #999;
+    padding: 20px;
+    position: relative;
+    min-height: 350px;
+}
+
+/* LINEAS ROJAS EXACTAS */
+#caja::before {
+    content: "";
+    position: absolute;
+    left: -15px;
+    top: 10px;
+    height: 90%;
+    width: 2px;
+    background: red;
+}
+
+#caja::after {
+    content: "";
+    position: absolute;
+    right: -15px;
+    top: 10px;
+    height: 90%;
+    width: 2px;
+    background: red;
+}
+
+/* LOGO */
+#caja img {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+/* TEXTO */
+.articulo {
+    margin-bottom: 25px;
+}
+
+.articulo h3 {
+    color: blue;
+    margin-bottom: 8px;
+}
+
+.articulo ol {
+    margin-left: 20px;
+}
+
+.articulo li {
+    margin-bottom: 5px;
+}
